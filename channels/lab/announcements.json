@@ -3,6 +3,20 @@
   "appId": "lab",
   "releases": [
     {
+      "version": "1.0.16",
+      "title": "Independent conversation jobs and attachment handoffs",
+      "summary": "Assign Kanban work to Chat, Social, Automation or custom assignees and pass independent jobs between conversations.",
+      "highlights": [
+        "Selected attachments are pinned to their original versions.",
+        "Receiving conversations keep their own model, mode and permission configuration.",
+        "Agent proposals require approval; external Social messages require final recipient and content review.",
+        "Includes compact chat and Frame improvements. Windows x64 setup and signed updater payload are available."
+      ],
+      "publishedAt": "2026-11-29T02:12:47Z",
+      "publication": "update",
+      "platforms": {}
+    },
+    {
       "version": "1.0.14",
       "title": "Reliable chat approvals and Office plugin updates",
       "summary": "Chat approvals recover from invalid tool inputs. LAB includes the DocsX update and offers SpreadX 0.1.5.",
