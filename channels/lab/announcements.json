@@ -3,6 +3,19 @@
   "appId": "lab",
   "releases": [
     {
+      "version": "1.0.17",
+      "title": "One approval for conversation jobs",
+      "summary": "Auto-approve jobs per chat. WhatsApp jobs that need approval ask once, after the message is ready.",
+      "highlights": [
+        "Turn on the shield in a chat to allow its jobs to run automatically.",
+        "For recurring WhatsApp announcements in Kanban, enable the shield in the linked group conversation and choose Send when ready.",
+        "Pausing the task stops future sends. The existing Windows setup installs the update."
+      ],
+      "publishedAt": "2026-11-29T03:28:58Z",
+      "publication": "update",
+      "platforms": {}
+    },
+    {
       "version": "1.0.16",
       "title": "Independent conversation jobs and attachment handoffs",
       "summary": "Assign Kanban work to Chat, Social, Automation or custom assignees and pass independent jobs between conversations.",
