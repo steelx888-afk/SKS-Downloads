@@ -3,6 +3,24 @@
   "appId": "lab",
   "releases": [
     {
+      "version": "1.0.19",
+      "title": "One offline installer for Apple silicon and Intel Macs",
+      "summary": "Install SKS LAB on macOS 14 or later. The installer automatically chooses the app for your Mac.",
+      "highlights": [
+        "Open the disk image and run Install SKS LAB.pkg. It installs LAB in your own Applications folder.",
+        "Verified startup on Apple silicon and under Rosetta for the Intel app.",
+        "The package is unsigned and has no Apple notarization."
+      ],
+      "publishedAt": "2026-11-30T11:07:45Z",
+      "publication": "installer",
+      "platforms": {
+        "mac": {
+          "filename": "SKS-LAB-1.0.19-universal.dmg",
+          "publishedAt": "2026-11-30T11:07:45Z"
+        }
+      }
+    },
+    {
       "version": "1.0.18",
       "title": "Native LAB installer for Apple silicon Macs",
       "summary": "Install SKS LAB on Apple silicon Macs running macOS 13 or later. The Windows download remains on version 1.0.17.",
