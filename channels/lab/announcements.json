@@ -3,6 +3,25 @@
   "appId": "lab",
   "releases": [
     {
+      "version": "1.0.18",
+      "title": "Native LAB installer for Apple silicon Macs",
+      "summary": "Install SKS LAB on Apple silicon Macs running macOS 13 or later. The Windows download remains on version 1.0.17.",
+      "highlights": [
+        "Includes the native application, engine and bundled runtime.",
+        "Installation, startup and reinstall passed in an isolated Mac profile.",
+        "The signed update feed selects the compatible Mac package.",
+        "Ad-hoc signed; not Apple-notarized. Intel Mac builds are not available."
+      ],
+      "publishedAt": "2026-11-30T06:03:49Z",
+      "publication": "installer",
+      "platforms": {
+        "mac": {
+          "filename": "SKS-LAB-1.0.18-mac-arm64.dmg",
+          "publishedAt": "2026-11-30T06:03:49Z"
+        }
+      }
+    },
+    {
       "version": "1.0.17",
       "title": "One approval for conversation jobs",
       "summary": "Auto-approve jobs per chat. WhatsApp jobs that need approval ask once, after the message is ready.",
