@@ -3,6 +3,25 @@
   "appId": "proz",
   "releases": [
     {
+      "version": "1.0.16",
+      "title": "Native PROZ installer for Apple silicon Macs",
+      "summary": "Install SKS PROZ on Apple silicon Macs running macOS 13 or later. The Windows download remains on version 1.0.14.",
+      "highlights": [
+        "Includes the native application, engine and bundled runtime.",
+        "Installation, startup and reinstall passed in an isolated Mac profile.",
+        "The signed update feed selects the compatible Mac package.",
+        "Ad-hoc signed; not Apple-notarized. Intel Mac builds are not available."
+      ],
+      "publishedAt": "2026-11-30T06:14:10Z",
+      "publication": "installer",
+      "platforms": {
+        "mac": {
+          "publishedAt": "2026-11-30T06:14:10Z",
+          "filename": "SKS-PROZ-1.0.16-mac-arm64.dmg"
+        }
+      }
+    },
+    {
       "version": "1.0.11",
       "title": "Windows file paths and Kilo worktrees",
       "summary": "Materials, Deep Research, and Kilo worktrees handle deeply nested Windows paths.",
