@@ -3,6 +3,22 @@
   "appId": "designz",
   "releases": [
     {
+      "version": "1.0.20",
+      "publication": "version",
+      "publishedAt": "2026-12-03T07:53:03Z",
+      "title": "Independent screen windows and a more compact Frame",
+      "summary": "Open a Frame screen in its own window while keeping the rest of your workspace available. This release also includes shared Workspace, chat and document workflow improvements.",
+      "highlights": [
+        "Open individual screens without Frame headers or tabs. Closing a separate window returns its screen to Frame.",
+        "Smaller headers and controls leave more room for content in docked and separate Frame windows, with screen expansion in Tabs and Focus.",
+        "Updated Calendar, Weather, Kanban and Desk experiences, shared navigation, chat and subagent approvals, and connector catalogs.",
+        "Includes the latest DocsX document workflow, SlideX template snapshots and bundled PMM improvements.",
+        "Save web-editor changes before separating their screens. Native applications keep their running sessions; live native-app transfer was not re-tested for this release.",
+        "Source and version notes only. No new installers or automatic-update package are included; existing downloads retain their published versions."
+      ],
+      "platforms": {}
+    },
+    {
       "version": "1.0.15",
       "publication": "update",
       "publishedAt": "2026-11-28T08:44:15.426Z",
