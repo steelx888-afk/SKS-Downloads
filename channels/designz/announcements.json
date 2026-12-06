@@ -3,6 +3,21 @@
   "appId": "designz",
   "releases": [
     {
+      "version": "1.0.21",
+      "publication": "update",
+      "publishedAt": "2026-12-06T10:36:22.708Z",
+      "title": "Organised Materials, live agent activity and safer installer recovery",
+      "summary": "Windows application 1.0.21 and Setup 1.0.21.6 include the latest Designz chat, Materials and maintained installer improvements.",
+      "highlights": [
+        "Browse separate Chat, Workspace and Plugins Materials, preserving IDs, versions and links. Show working files reveals retained intermediate outputs.",
+        "Follow live nested and background subagent activity in the compact chat work row.",
+        "The maintained installer adds resumable downloads, recovery, repeated repair, version selection and safe cleanup after successful startup.",
+        "Windows Setup 1.0.21.6 and application 1.0.21 are unsigned and may show Unknown publisher or SmartScreen. Update metadata remains signed and downloads use size and SHA-256 verification.",
+        "Existing macOS downloads remain at their published version."
+      ],
+      "platforms": {}
+    },
+    {
       "version": "1.0.20",
       "publication": "version",
       "publishedAt": "2026-12-03T07:53:03Z",
